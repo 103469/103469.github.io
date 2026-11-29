@@ -185,7 +185,7 @@ button{font:inherit}
 .gres__me.is-full .gme__thin{display:none}
 .gres__me.is-full .gme__full{display:block}
 .gres__me.is-full .gme__btns{display:flex}
-.gres__me.is-full .thumb{background:url(../demos/foto/barber-knip.jpg) center/cover}
+.gres__me.is-full .thumb{background:url(../img/v9/th-barber-knip.webp) center/cover}
 .gres__me.is-full .thumb span{display:none}
 .gme__btns{grid-column:1/-1;gap:6px;margin-top:8px;flex-wrap:wrap}
 .gme__btns span{font-size:13px;font-weight:600;padding:6px 12px;border-radius:99px;box-shadow:inset 0 0 0 1px #DADCE0;color:#1A73E8}
@@ -246,7 +246,7 @@ button{font:inherit}
 .speed__row b{text-align:right;font-variant-numeric:tabular-nums;font-size:22px;font-weight:800;letter-spacing:-.03em}
 .speed__legend{font-size:14px;color:var(--mute-d);margin:4px 0 0}
 .gprof{display:grid;grid-template-columns:1.2fr 1fr;border-radius:20px;overflow:hidden;background:#fff;box-shadow:0 30px 60px -30px rgba(11,13,12,.35)}
-.gprof__img{background:url(../demos/foto/rest-hero.jpg) center/cover;min-height:240px}
+.gprof__img{background:url(../img/v9/gprof-rest.webp) center/cover;min-height:240px}
 .gprof__t{padding:22px}
 .gprof__t b{display:block;font-size:20px;letter-spacing:-.02em}
 .gprof__t .st{color:#E8A317;font-size:14px}
