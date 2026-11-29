@@ -238,7 +238,7 @@ button{font:inherit}
 .gi__t p{margin:0;color:#3A3E3B;max-width:440px}
 .gi__v{grid-column:7/span 6}
 .speed{display:grid;gap:18px}
-.speed__row{display:grid;grid-template-columns:150px 1fr 64px;gap:16px;align-items:center;font-size:16px;font-weight:600}
+.speed__row{display:grid;grid-template-columns:150px 1fr 96px;gap:16px;align-items:center;font-size:16px;font-weight:600}
 .speed__bar{height:14px;border-radius:99px;background:var(--cream2);overflow:hidden}
 .speed__bar i{display:block;height:100%;width:0;border-radius:99px;background:#D9705B;transition:width 1.6s var(--ease) .3s}
 .speed__row--new .speed__bar i{background:var(--ink)}
@@ -496,7 +496,7 @@ button{font:inherit}
   .make__dev{justify-self:center;margin-top:30px}
   .phone{width:290px;height:580px}
   .gi{padding:40px 0;gap:28px}
-  .speed__row{grid-template-columns:110px 1fr 56px;font-size:14px}
+  .speed__row{grid-template-columns:110px 1fr 84px;font-size:14px}
   .gprof{grid-template-columns:1fr}.gprof__img{min-height:170px}
   .callrow{grid-template-columns:1fr 1fr 1fr;gap:8px}.callrow span{padding:16px;font-size:15px}
   .member{grid-template-columns:1fr 1fr;gap:18px}.member+.member{margin-top:50px}.member .h3{font-size:34px}
