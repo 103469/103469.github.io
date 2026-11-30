@@ -76,7 +76,7 @@
     boxes.forEach((b) => { b.disabled = true; });
     add('_subject', 'Nieuwe aanvraag via de Sovera-site' + (zaak ? ': ' + zaak : '') + (picked.length ? ' (' + picked.join(', ') + ')' : ''));
     add('_template', 'table');
-    add('_captcha', 'false');
+    add('_captcha', 'true');
     add('_next', location.href.split('#')[0] + '#bedankt');
     form.action = cfg.formEndpoint;
     form.method = 'POST';
